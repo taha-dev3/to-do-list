@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#main{
+    width: 35%;
+    margin: auto;
+    background-color: rgba(128, 128, 128, 0.384);
+    height: 80vh;
+    display: flex;
+    margin-top: 60px;
+}
+
+#chota{
+     height: 55vh;
+     width: 90%;
+     background-color: antiquewhite;
+     margin: auto;
+     margin-bottom: 125px;
+     border-radius: 10px;
+
+}
+input{
+    width: 90%;
+    height: 42px;
+    margin-left: 20px;
+
+}
+#butt{
+    width: 90%;
+    height: 42px;
+    margin-left: 21px;
+    background-color: rgb(57, 190, 57);
+    margin-top: 5px;
+
+
+}
+h3{
+    margin-left: 24px;
+}
+h1{
+    text-align: center;
+}
+#modi{
+    border-radius:8px;
+    height: 33px;
+    margin-left: 240px;
+}
+#red{
+    height: 33px;
+    background-color: rgb(236, 58, 58);
+    width: 20%;
+    border-radius: 12px;
+}
